@@ -18,7 +18,7 @@ export default function GGSLogo({
   // The official brand is always used, including compact placements.
   const fullSizes = {
     sm: 'w-16 h-[34px]',
-    md: 'w-20 h-[43px] sm:w-24 sm:h-[52px]',
+    md: 'w-24 h-[52px] sm:w-28 sm:h-[60px]',
     lg: 'w-32 h-[69px] sm:w-36 sm:h-[77px]',
     xl: 'w-48 h-[103px] sm:w-56 sm:h-[120px]',
   };

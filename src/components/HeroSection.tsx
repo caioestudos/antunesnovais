@@ -11,7 +11,7 @@ interface HeroSectionProps {
 export default function HeroSection({ onNavigate, onOpenDiagnostic }: HeroSectionProps) {
   return (
     <section
-      className="relative min-h-screen pt-32 pb-20 sm:pt-40 sm:pb-28 flex flex-col justify-center overflow-hidden bg-transparent"
+      className="relative min-h-[100svh] pt-24 pb-14 sm:pt-40 sm:pb-28 flex flex-col justify-center overflow-hidden bg-transparent"
       id="hero"
     >
       {/* Background Decorative Gradient Orbs */}
@@ -28,28 +28,28 @@ export default function HeroSection({ onNavigate, onOpenDiagnostic }: HeroSectio
       />
 
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 z-10 w-full">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-9 sm:gap-12 lg:gap-8 items-center">
           
           {/* Left Column: Headline & Value Proposition */}
-          <div className="lg:col-span-7 space-y-8 text-center lg:text-left">
+          <div className="lg:col-span-7 space-y-6 sm:space-y-8 text-center lg:text-left">
             
             {/* Top Location Pill */}
-            <div className="inline-flex items-center space-x-2 px-4 py-2 bg-[#172033]/80 border border-[#C99855]/30 rounded-full shadow-lg backdrop-blur-md">
+            <div className="inline-flex max-w-full items-center space-x-2 px-3.5 sm:px-4 py-2 bg-[#172033]/80 border border-[#C99855]/30 rounded-full shadow-lg backdrop-blur-md">
               <span className="w-2 h-2 rounded-full bg-[#C99855] animate-pulse" />
-              <span className="text-[11px] font-mono font-bold tracking-widest text-[#C99855] uppercase">
+              <span className="text-[9px] sm:text-[11px] font-mono font-bold tracking-[0.14em] sm:tracking-widest text-[#C99855] uppercase truncate">
                 {GGS_HERO_DATA.tagline}
               </span>
             </div>
 
             {/* Main Headline */}
-            <h1 className="text-4xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight text-white font-display leading-[1.08]">
+            <h1 className="text-[2.55rem] sm:text-6xl lg:text-7xl font-normal tracking-[-0.04em] text-white font-display leading-[1.04] text-balance">
               Orientação jurídica <br className="hidden sm:block" />
               com <span className="gold-text font-black">clareza</span>, <br />
               proximidade e segurança.
             </h1>
 
             {/* Subtitle */}
-            <p className="text-base sm:text-lg text-slate-300 max-w-2xl mx-auto lg:mx-0 leading-relaxed font-sans font-normal">
+            <p className="text-sm sm:text-lg text-slate-300 max-w-2xl mx-auto lg:mx-0 leading-relaxed font-sans font-normal text-pretty">
               {GGS_HERO_DATA.subtitle}
             </p>
 
@@ -59,7 +59,7 @@ export default function HeroSection({ onNavigate, onOpenDiagnostic }: HeroSectio
                 href={`https://wa.me/${GGS_COMPANY_INFO.whatsapp}?text=${encodeURIComponent('Olá! Preciso de orientação jurídica e gostaria de falar com a equipe do Antunes Novaes Advogados.')}`}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-full sm:w-auto px-8 py-4 bg-gradient-to-r from-[#C99855] via-[#F3D6A5] to-[#A97032] text-[#0D1424] font-extrabold text-xs font-mono tracking-widest uppercase rounded-xl hover:shadow-[0_0_30px_rgba(201,152,85,0.5)] hover:scale-[1.02] active:scale-[0.98] transition-all flex items-center justify-center space-x-3 cursor-pointer shadow-lg border border-[#F7E5C4]/40"
+                className="w-full sm:w-auto min-h-12 px-6 sm:px-8 py-3.5 sm:py-4 bg-gradient-to-r from-[#C99855] via-[#F3D6A5] to-[#A97032] text-[#0D1424] font-extrabold text-[11px] sm:text-xs font-mono tracking-widest uppercase rounded-xl hover:shadow-[0_0_30px_rgba(201,152,85,0.5)] hover:scale-[1.02] active:scale-[0.98] transition-all flex items-center justify-center space-x-3 cursor-pointer shadow-lg border border-[#F7E5C4]/40"
               >
                 <span>FALAR COM A EQUIPE</span>
                 <ArrowUpRight className="w-4 h-4" />
@@ -67,7 +67,7 @@ export default function HeroSection({ onNavigate, onOpenDiagnostic }: HeroSectio
 
               <button
                 onClick={onOpenDiagnostic}
-                className="w-full sm:w-auto px-8 py-4 bg-[#172033] hover:bg-[#24334D] text-[#C99855] border border-[#C99855]/30 font-bold text-xs font-mono tracking-widest uppercase rounded-xl transition-all flex items-center justify-center space-x-2 cursor-pointer"
+                className="w-full sm:w-auto min-h-12 px-6 sm:px-8 py-3.5 sm:py-4 bg-[#172033] hover:bg-[#24334D] text-[#C99855] border border-[#C99855]/30 font-bold text-[11px] sm:text-xs font-mono tracking-widest uppercase rounded-xl transition-all flex items-center justify-center space-x-2 cursor-pointer"
               >
                 <Shield className="w-4 h-4 text-[#C99855]" />
                 <span>CONTAR MINHA DEMANDA</span>
@@ -75,7 +75,7 @@ export default function HeroSection({ onNavigate, onOpenDiagnostic }: HeroSectio
             </div>
 
             {/* Key Trust Signals */}
-            <div className="pt-6 border-t border-slate-800/80 grid grid-cols-3 gap-4 max-w-lg mx-auto lg:mx-0">
+            <div className="pt-5 sm:pt-6 border-t border-slate-800/80 grid grid-cols-3 gap-2 sm:gap-4 max-w-lg mx-auto lg:mx-0">
               <div>
                 <span className="text-2xl sm:text-3xl font-extrabold text-white font-display block">4</span>
                 <span className="text-[10px] font-mono text-slate-400 uppercase tracking-wider">Áreas de Atuação</span>
@@ -96,7 +96,7 @@ export default function HeroSection({ onNavigate, onOpenDiagnostic }: HeroSectio
           <div className="lg:col-span-5 relative">
             
             {/* Glow Background Card frame */}
-            <div className="relative glass-law-card rounded-3xl p-8 sm:p-10 shadow-2xl border border-[#C99855]/30 space-y-8">
+            <div className="relative glass-law-card rounded-[1.4rem] sm:rounded-3xl p-5 sm:p-10 shadow-2xl border border-[#C99855]/30 space-y-6 sm:space-y-8">
               
               {/* Card Header with Logo */}
               <div className="flex items-center justify-between border-b border-white/10 pb-6">

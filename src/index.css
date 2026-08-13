@@ -1,9 +1,10 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Outfit:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Marcellus&display=swap');
 @import "tailwindcss";
 
 @theme {
-  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
-  --font-display: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Marcellus", Georgia, serif;
+  --font-mono: "Manrope", ui-sans-serif, system-ui, sans-serif;
   
   --color-navy-dark: #0D1424;
   --color-navy-card: #141D30;
@@ -14,7 +15,13 @@
   --color-gold-dark: #805426;
   --color-c-text: #F8FAFC;
   --color-c-text-muted: #94A3B8;
-  --color-c-border: rgba(212, 175, 55, 0.15);
+  --color-c-border: rgba(201, 152, 85, 0.15);
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 92px;
+  background: #0D1424;
 }
 
 body {
@@ -24,6 +31,16 @@ body {
   overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  touch-action: pan-y;
+}
+
+.font-display {
+  letter-spacing: -0.025em;
+}
+
+.font-mono {
+  letter-spacing: 0.11em;
 }
 
 /* Gold Gradient Text */
@@ -34,16 +51,16 @@ body {
 }
 
 .gold-border-glow {
-  box-shadow: 0 0 25px rgba(212, 175, 55, 0.12);
-  border: 1px solid rgba(212, 175, 55, 0.25);
+  box-shadow: 0 0 25px rgba(201, 152, 85, 0.12);
+  border: 1px solid rgba(201, 152, 85, 0.25);
 }
 
 /* Glassmorphism Card for Luxury Law Firm Design */
 .glass-law-card {
-  background: linear-gradient(135deg, rgba(19, 27, 46, 0.85) 0%, rgba(10, 15, 29, 0.95) 100%);
+  background: linear-gradient(135deg, rgba(20, 29, 48, 0.88) 0%, rgba(13, 20, 36, 0.96) 100%);
   backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px);
-  border: 1px solid rgba(212, 175, 55, 0.18);
+  border: 1px solid rgba(201, 152, 85, 0.18);
   box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.05);
 }
 
@@ -52,9 +69,9 @@ body {
 }
 
 .glass-law-card-hover:hover {
-  border-color: rgba(212, 175, 55, 0.45);
+  border-color: rgba(201, 152, 85, 0.45);
   transform: translateY(-4px);
-  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.6), 0 0 30px rgba(212, 175, 55, 0.15);
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.6), 0 0 30px rgba(201, 152, 85, 0.15);
 }
 
 /* Scrollbar styles */
@@ -70,7 +87,7 @@ body {
 ::-webkit-scrollbar-thumb {
   background: #172033;
   border-radius: 9999px;
-  border: 1px solid rgba(212, 175, 55, 0.2);
+  border: 1px solid rgba(201, 152, 85, 0.2);
 }
 
 ::-webkit-scrollbar-thumb:hover {
@@ -85,4 +102,47 @@ body {
 
 .animate-pulse-glow {
   animation: pulseGlow 6s ease-in-out infinite;
+}
+
+button,
+a,
+input,
+select,
+textarea {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button,
+a {
+  touch-action: manipulation;
+}
+
+@media (max-width: 639px) {
+  html {
+    scroll-padding-top: 76px;
+  }
+
+  .glass-law-card {
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    box-shadow: 0 14px 30px rgba(0, 0, 0, 0.34), inset 0 1px 0 rgba(255, 255, 255, 0.04);
+  }
+
+  .glass-law-card-hover:hover {
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }

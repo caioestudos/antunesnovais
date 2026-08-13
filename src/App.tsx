@@ -86,10 +86,10 @@ export default function App() {
         href={`https://wa.me/${GGS_COMPANY_INFO.whatsapp}?text=${encodeURIComponent('Olá! Gostaria de falar com a equipe do Antunes Novaes Advogados.')}`}
         target="_blank"
         rel="noopener noreferrer"
-        className="fixed bottom-6 right-6 z-40 cursor-pointer"
+        className="fixed bottom-[max(1rem,env(safe-area-inset-bottom))] right-4 sm:bottom-6 sm:right-6 z-40 cursor-pointer"
         aria-label="Atendimento do Antunes Novaes Advogados pelo WhatsApp"
       >
-        <div className="w-14 h-14 bg-gradient-to-r from-[#C99855] via-[#F3D6A5] to-[#A97032] text-[#0D1424] rounded-full flex items-center justify-center shadow-[0_0_25px_rgba(201,152,85,0.4)] hover:scale-110 active:scale-95 transition-all duration-300 relative border border-[#F7E5C4]/40">
+        <div className="w-13 h-13 sm:w-14 sm:h-14 bg-gradient-to-r from-[#C99855] via-[#F3D6A5] to-[#A97032] text-[#0D1424] rounded-full flex items-center justify-center shadow-[0_0_25px_rgba(201,152,85,0.4)] hover:scale-110 active:scale-95 transition-all duration-300 relative border border-[#F7E5C4]/40">
           <span className="absolute inset-0 rounded-full bg-[#C99855] animate-ping opacity-25" />
           <MessageCircle className="w-6 h-6 relative z-10 fill-current" />
         </div>
